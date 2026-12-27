@@ -2,7 +2,7 @@
 
 A parcel delivery web app where customers book and track parcels, and admins manage deliveries.
 
-**Live demo:** _add your Vercel or Netlify link here_
+**Live demo:** Open " https://assignment-12-logistics-web-app.vercel.app/ ".
 
 ## Product Vision & USP
 **Target users:** home-based businesses, Instagram and WhatsApp sellers, and small shops.
